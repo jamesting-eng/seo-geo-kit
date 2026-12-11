@@ -25,9 +25,9 @@ GEO (Generative Engine Optimization — optimization for AI search such as AI Ov
 - **Clear semantics**: short paragraphs, layered subheadings, use lists. Make "one paragraph independently answer one question".
 - **Crawlable**: `robots.txt` allows, `sitemap.xml` correct, no login wall blocking rendering.
 
-## GEO practical framework (actionable audit checklist, absorbed from general GEO methodology)
+## GEO practical framework (actionable audit checklist)
 
-> Position unchanged: GEO is still SEO fundamentals, and the "myth-busting table" below holds. The following turns "making content citable by AI" into executable actions and incorporates all quantitative criteria of the general GEO audit framework.
+> Position unchanged: GEO is still SEO fundamentals, and the "myth-busting table" below holds. The following turns "making content citable by AI" into executable actions and embeds a full set of quantitative audit criteria.
 
 ### 0. Myth-busting table ("optimizations" explicitly rejected by Google primary sources)
 
@@ -98,9 +98,9 @@ AI crawlers **do not execute JavaScript** — titles, body text, and structured 
 - Fact 2
 ```
 
-### 5. Quantitative audit criteria (third-party heuristics, not Google hard metrics)
+### 5. Quantitative audit criteria (industry heuristics, not Google hard metrics)
 
-> The following weights come from third-party GEO audit frameworks (claude-seo / AEO research), for **self-checking strengths and weaknesses**, **not equal to Google's ranking formula**. Google's official position remains "GEO is SEO fundamentals".
+> These weights are industry heuristics, for **self-checking strengths and weaknesses**, **not equal to Google's ranking formula**. Google's official position remains "GEO is SEO fundamentals".
 
 | Dimension | Weight | Strong signals |
 |---|---|---|
@@ -150,7 +150,7 @@ Check one by one, list specific fixes for anything failing:
 - **RSL 1.0** (Really Simple Licensing, backed by Reddit/Yahoo/Medium/Cloudflare/CC etc.): machine-readable AI licensing terms, optional to watch.
 - **WebMCP / UCP** and other "site <-> AI agent direct connection" standards are early; not mandatory yet, watch their progress.
 
-### 11. Optional external loop: real visibility verification + rewriting execution (absorbed from general `seo-geo`, included under "install-and-use")
+### 11. Optional external loop: real visibility verification + rewriting execution (included under "install-and-use")
 
 > Sections 1–9 above are **on-site static audit** (whether the content itself is easily citable by AI). The two below are **off-site executable loops**: (1) actually look at what AI engines currently return (field test, not just audit); (2) turn "should rewrite" into "rewritten by stages". Neither is a duplicate; they are the two legs of on-site audit.
 >
