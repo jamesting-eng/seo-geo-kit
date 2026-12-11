@@ -6,7 +6,7 @@ A reusable growth-infrastructure playbook for multi-site operations: marketing s
 
 - Deployment / CDN prerequisites: HTTPS, crawler allow-lists, SSR real HTML, root-reachable robots.txt and sitemap, a crawlability self-check matrix, Core Web Vitals, and staging `noindex`.
 - SEO indexing: Google Search Console and Baidu Webmaster, domain vs. subdomain property isolation, independent submission-channel quotas, sitemap backoff and versioned URLs, and `lastmod` discipline.
-- GEO (generative engine optimization): optimization for AI search and LLMs, including the fully incorporated general GEO audit framework.
+- GEO (generative engine optimization): optimization for AI search and LLMs, with a built-in GEO audit framework.
 - First-party analytics: cookieless, compliant, session-level tracking.
 - Traffic analytics registration: per-site GA4 / Baidu Tongji.
 - Blog content pages: programmatic SEO plus a lead-capture loop.
