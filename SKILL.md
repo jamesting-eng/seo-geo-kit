@@ -2,10 +2,10 @@
 name: seo-geo-kit
 slug: seo-geo-kit
 displayName: SEO/GEO Growth Kit
-version: "1.1.2"
+version: "1.1.3"
 summary: |
   A reusable growth-infrastructure playbook for multi-site operations (marketing sites, DTC stores, product sites, SaaS sites) — deployment/CDN prerequisites, SEO indexing, GEO (AI search optimization), first-party analytics (two compliant tiers: explicit cookie consent and implicit cookieless), traffic analytics registration (GA4 / Baidu Tongji), blog content pages, and marketing email (SES setup and dual templates). Includes a built-in GEO audit framework (AI crawler list, passage-level citability scoring, per-platform differences, llms.txt evidence and format, Who-How-Why quality test, AI content policy, with nothing omitted), and includes two optional external integrations (DataForSEO MCP real-visibility probing, FLOW 21-stage content rewriting) as conditional enhancement paths under an "install-and-use" principle (not duplicates, not disproven by practice). Distilled from multi-site field testing of "plan vs. reality" pitfalls and decision corrections — deployment prerequisites, GA4/Baidu false alarms, GSC/Baidu Webmaster timing, sending-subdomain authentication, logo alignment — so a new site can apply it directly. Hard corrections on indexing and sending are included: Baidu's three submission channels have independent quotas, the decision order for a zero sitemap quota (entity association > ICP filing number > new-site probation), GSC sitemap backoff and the versioned-URL fix, lastmod changes only with real content changes; on the email side: named short variables, explicit letter type, pure-CSS logo to dodge image blocking, parallel sends plus timeouts, and platform variable values that cannot contain spaces.
-license: MIT
+license: PolyForm-Noncommercial-1.0.0
 tags:
   - 'seo'
   - 'geo'
