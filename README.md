@@ -26,4 +26,4 @@ All examples use `example.com`, `<brand>`, and `<user>` placeholders. No real do
 
 ## License
 
-MIT
+PolyForm Noncommercial License 1.0.0 — free for noncommercial use; commercial use requires a separate license from the rights holder. See `LICENSE` for the full text and copyright notice.
